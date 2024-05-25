@@ -1,1 +1,0 @@
-I want to Implement an Image viewer in c++ sounds easy enough to be a side project 
