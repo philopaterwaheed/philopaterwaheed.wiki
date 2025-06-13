@@ -4,5 +4,5 @@ the up next projects that I think of implementing
 2. cth.sh Ui
    - I want to make an easy ui for cth.sh that fuzzy finds articles 
 3. personal buddy
-  - personal assistant with AI integration but with pixel art  
+   - personal assistant with AI integration but with pixel art  
   
