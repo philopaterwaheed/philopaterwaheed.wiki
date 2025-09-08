@@ -7,3 +7,4 @@ the up next projects that I think of implementing
    - personal assistant with AI integration but with pixel art  
 4. language agnostic unit tester 
    - a simple unit tester that tests deferent languages with it's simple syntax  
+5. simple markdown editor
